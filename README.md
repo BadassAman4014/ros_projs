@@ -1,4 +1,4 @@
-# 🦾 ros_projs — ROS 2 Learning Repository
+# ros_projs — ROS 2 Learning Repository
 
 This is my **personal learning repository** for robotics development with **ROS 2**.
 It documents my progress day by day as I explore the ROS 2 toolchain — from running
